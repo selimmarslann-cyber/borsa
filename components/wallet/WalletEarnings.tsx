@@ -95,7 +95,7 @@ export function WalletEarnings({ summaryData, walletAddress }: WalletEarningsPro
 
       {/* Earnings Breakdown */}
       <Card variant="surface" className="p-6 border-border-medium">
-        <h2 className="mb-4 text-xl font-bold">Bugüne kadar NONEX'ten ne kazandım?</h2>
+        <h2 className="mb-4 text-xl font-bold">Bugüne kadar NONEX&apos;ten ne kazandım?</h2>
         <div className="space-y-4">
           <div className="flex items-center justify-between rounded-lg border border-border-subtle bg-bg-surfaceSoft p-4">
             <div>

@@ -55,11 +55,11 @@ export function WalletLayout({ children, summaryData, loading }: WalletLayoutPro
         {/* Banner */}
         <Card variant="surface" className="mb-8 border-accent-primary/20 bg-accent-soft/5 p-6">
           <div className="mb-3 text-lg font-semibold text-text-primary">
-            NONEX'te paranı borsaya yatırmazsın, yine de borsadan kazanırsın.
+            NONEX&apos;te paranı borsaya yatırmazsın, yine de borsadan kazanırsın.
           </div>
           <ul className="space-y-1 text-sm text-text-muted">
             <li>• İşlemlerinden komisyon iadesi al</li>
-            <li>• Getirdiğin kullanıcıların fee'sinden pay kazan</li>
+            <li>• Getirdiğin kullanıcıların fee&apos;sinden pay kazan</li>
             <li>• Görevleri tamamla, ekstra bonusları topla</li>
           </ul>
         </Card>
@@ -92,7 +92,7 @@ export function WalletLayout({ children, summaryData, loading }: WalletLayoutPro
             {/* Total Earnings */}
             <Card variant="surface" className="p-6 hover-lift border-border-medium">
               <div className="mb-2 text-sm font-semibold text-text-muted uppercase tracking-wider">
-                NONEX'ten Kazancım
+                NONEX&apos;ten Kazancım
               </div>
               <div className="text-3xl font-bold text-success">
                 +${summaryData.totalEarningsUsd.toLocaleString('en-US', {
@@ -165,7 +165,7 @@ export function WalletLayout({ children, summaryData, loading }: WalletLayoutPro
           <p className="text-xs text-text-muted leading-relaxed">
             <strong className="text-text-secondary">ℹ️ Non-Custodial:</strong> NONEX non-custodial
             çalışır. Tüm varlıkların kendi cüzdanındadır, biz sadece on-chain veriyi okuyup
-            gösteriyoruz. Kazançların "fee share balance" olarak tutulur; çekim özelliği ileride
+            gösteriyoruz. Kazançların &quot;fee share balance&quot; olarak tutulur; çekim özelliği ileride
             eklenecektir.
           </p>
         </Card>

@@ -99,7 +99,7 @@ export default function InfluencerApplyPage() {
             <div className="mb-4 text-6xl">✅</div>
             <h1 className="mb-4 text-2xl font-bold">Application Submitted!</h1>
             <p className="text-text-muted">
-              Your influencer application has been submitted. We'll review it and get back to you
+              Your influencer application has been submitted. We&apos;ll review it and get back to you
               soon.
             </p>
             <p className="mt-4 text-sm text-text-muted">Redirecting to referral dashboard...</p>

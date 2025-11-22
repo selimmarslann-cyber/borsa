@@ -64,7 +64,7 @@ export default function ListingPage() {
             <div className="mb-4 text-4xl">✓</div>
             <h2 className="mb-2 text-2xl font-bold">Thank You!</h2>
             <p className="text-text-muted">
-              Your listing request has been submitted. We'll review it and get back to you soon.
+              Your listing request has been submitted. We&apos;ll review it and get back to you soon.
             </p>
           </Card>
         </div>
