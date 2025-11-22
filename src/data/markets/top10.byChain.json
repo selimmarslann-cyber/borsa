@@ -1,0 +1,251 @@
+{
+  "1": [
+    {
+      "symbol": "WETH",
+      "tokenAddress": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "primaryPool": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "WBTC",
+      "tokenAddress": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "primaryPool": "0xcbcdf9626bc03e24f779434178a73a0b4bad62ed",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "USDC",
+      "tokenAddress": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "primaryPool": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "USDT",
+      "tokenAddress": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "primaryPool": "0x3416cF6C708Da44DB2624D63ea0AAef7113527C6",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "LINK",
+      "tokenAddress": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "primaryPool": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "UNI",
+      "tokenAddress": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+      "primaryPool": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "PEPE",
+      "tokenAddress": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
+      "primaryPool": "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "SHIB",
+      "tokenAddress": "0x95aD61b0a150d79219dCF64E1E6Cc01f0B64C4cE",
+      "primaryPool": "0x2f846f99a9b2274ab5edc8e03cb639f2c219c6ae",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "AAVE",
+      "tokenAddress": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+      "primaryPool": "0x60594a405d53811d3bc4766596efd80fd545a270",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "MKR",
+      "tokenAddress": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+      "primaryPool": "0x5c1e2f4e1df9bc0ce8f0dab66f0cc35663a64a7f",
+      "dex": "uniswap-v3"
+    }
+  ],
+  "56": [
+    {
+      "symbol": "WBNB",
+      "tokenAddress": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "CAKE",
+      "tokenAddress": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+      "primaryPool": "0xd2f9041b3b5b3b3b3b3b3b3b3b3b3b3b3b3b3b3b",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "USDT",
+      "tokenAddress": "0x55d398326f99059fF775485246999027B3197955",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "USDC",
+      "tokenAddress": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "ETH",
+      "tokenAddress": "0x2170Ed0880ac9A755fd29B2688956BD959F933F8",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "BTCB",
+      "tokenAddress": "0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "XRP",
+      "tokenAddress": "0x1D2F0da169ceB9fC7B3144628dB156f3F6c60dBE",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "ADA",
+      "tokenAddress": "0x3EE2200Efb3400fAbB9AacF31297cBdD1d435D47",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "DOGE",
+      "tokenAddress": "0xbA2aE424d960c26247Dd6c32edC70B295c744C43",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    },
+    {
+      "symbol": "DOT",
+      "tokenAddress": "0x7083609fCE4d1d8Dc0C979AAb8c869Ea2C873402",
+      "primaryPool": "0x36696169c63e42cd08ce11f5debbadce4d36a4e4",
+      "dex": "pancakeswap-v3"
+    }
+  ],
+  "42161": [
+    {
+      "symbol": "ARB",
+      "tokenAddress": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "GMX",
+      "tokenAddress": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+      "primaryPool": "0x1ddc4c8e925b5F8A5e21B0b45043E3bdE4D6E6d6",
+      "dex": "camelot"
+    },
+    {
+      "symbol": "WETH",
+      "tokenAddress": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "USDC",
+      "tokenAddress": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "USDT",
+      "tokenAddress": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "WBTC",
+      "tokenAddress": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "LINK",
+      "tokenAddress": "0xf97f4df75117a78c1A5a0DBb814Af92458539FB4",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "UNI",
+      "tokenAddress": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "MAGIC",
+      "tokenAddress": "0x539bdE0d7Dbd336b79148AA742883198BBF60342",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "GRAIL",
+      "tokenAddress": "0x3d9907F9a368ad0a51Be2f8dC3C83E9a29d6AA98",
+      "primaryPool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+      "dex": "camelot"
+    }
+  ],
+  "8453": [
+    {
+      "symbol": "WETH",
+      "tokenAddress": "0x4200000000000000000000000000000000000006",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "AERO",
+      "tokenAddress": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "USDC",
+      "tokenAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "USDT",
+      "tokenAddress": "0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "cbETH",
+      "tokenAddress": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "DAI",
+      "tokenAddress": "0x50c5725949A6F0c72E6C4a641F24049A917E0d6E",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "OP",
+      "tokenAddress": "0x4200000000000000000000000000000000000042",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    },
+    {
+      "symbol": "WETH",
+      "tokenAddress": "0x4200000000000000000000000000000000000006",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "USDC",
+      "tokenAddress": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "uniswap-v3"
+    },
+    {
+      "symbol": "DEGEN",
+      "tokenAddress": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed",
+      "primaryPool": "0x50c9b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8",
+      "dex": "aerodrome"
+    }
+  ]
+}
+

@@ -1,0 +1,230 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@layer base {
+  * {
+    @apply border-border-subtle;
+  }
+  
+  body {
+    @apply bg-bg-main text-text-secondary;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11'; /* Better number rendering */
+  }
+
+  /* Typography Standardization - Line Heights */
+  .text-xs {
+    line-height: 1.5; /* 18px for 12px font */
+  }
+
+  .text-sm {
+    line-height: 1.5; /* 21px for 14px font */
+  }
+
+  .text-base {
+    line-height: 1.5; /* 24px for 16px font */
+  }
+
+  .text-lg {
+    line-height: 1.5; /* 27px for 18px font */
+  }
+
+  .text-xl {
+    line-height: 1.5; /* 30px for 20px font */
+  }
+
+  /* Typography Standardization - Line Heights */
+  .text-xs {
+    line-height: 1.5; /* 18px for 12px font */
+  }
+
+  .text-sm {
+    line-height: 1.5; /* 21px for 14px font */
+  }
+
+  .text-base {
+    line-height: 1.5; /* 24px for 16px font */
+  }
+
+  .text-lg {
+    line-height: 1.5; /* 27px for 18px font */
+  }
+
+  .text-xl {
+    line-height: 1.4; /* 28px for 20px font */
+  }
+
+  /* Touch Target Minimum Sizes for Mobile */
+  @media (max-width: 768px) {
+    button, a, input[type="button"], input[type="submit"] {
+      min-height: 44px;
+      min-width: 44px;
+    }
+  }
+
+  /* Logo animation keyframes */
+  @keyframes draw {
+    from {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+    }
+    to {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 0;
+    }
+  }
+
+  /* Shimmer animation for buttons */
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  /* Fade in animation */
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out forwards;
+  }
+
+  /* Premium scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-surface;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border-medium rounded-full;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-border-accent;
+  }
+}
+
+@layer utilities {
+  /* Premium scrollbar utility */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(139, 147, 167, 0.4) transparent;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-track {
+    @apply bg-bg-surface;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-border-medium rounded-full;
+    border: 1px solid transparent;
+    background-clip: content-box;
+  }
+  
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    @apply bg-border-accent;
+  }
+
+  /* Premium glow effects */
+  .glow-accent {
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.3);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 20px rgba(0, 230, 118, 0.3);
+  }
+
+  .glow-danger {
+    box-shadow: 0 0 20px rgba(255, 82, 82, 0.3);
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, #00D9FF 0%, #0088FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Premium Modal Styling */
+  .modal-premium {
+    background: linear-gradient(180deg, #0B0E12 0%, #090B0F 100%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 40px rgba(0, 180, 255, 0.15);
+    border-radius: 24px;
+  }
+
+  /* Premium Wallet Button */
+  .wallet-button {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 50px;
+    padding: 8px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Premium Influencer Card */
+  .influencer-card-premium {
+    background: #0E1015;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+    padding: 24px;
+  }
+
+  /* Glassmorphism effect */
+  .glass {
+    background: rgba(19, 24, 41, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Premium hover effects */
+  .hover-lift {
+    transition: transform 200ms ease, box-shadow 200ms ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Smooth focus rings */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-accent-primary focus:ring-offset-2 focus:ring-offset-bg-main;
+  }
+
+  /* Premium card hover */
+  .card-hover {
+    @apply transition-all duration-250 hover:bg-bg-surfaceSoft hover:border-border-accent;
+  }
+}
+

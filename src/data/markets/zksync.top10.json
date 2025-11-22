@@ -1,0 +1,74 @@
+[
+  {
+    "symbol": "NOP",
+    "chainId": 324,
+    "tokenAddress": "0x0000000000000000000000000000000000000000",
+    "primaryPool": "0x0000000000000000000000000000000000000000",
+    "dex": "mute-io",
+    "note": "NOP contract address to be updated when available"
+  },
+  {
+    "symbol": "WETH",
+    "chainId": 324,
+    "tokenAddress": "0x5AEa5775959fBC2557Cc8789bC1BF90A239D9a91",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "USDC",
+    "chainId": 324,
+    "tokenAddress": "0x3355df6D4c9C3035724Fd0e3914dE96A5a83aaf4",
+    "primaryPool": "0xc58e11ef9652f0b8d33ef52c59a7f12e72629987",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "USDT",
+    "chainId": 324,
+    "tokenAddress": "0x493257fD37EDB34451f62EDf8D2a0C418852bA4C",
+    "primaryPool": "0x8df7b2928757f14b0485852c281c2b7af62c5e55",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "WBTC",
+    "chainId": 324,
+    "tokenAddress": "0xBBeB516fb02a01611cBBE0453Fe3c580D7281011",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "LINK",
+    "chainId": 324,
+    "tokenAddress": "0x0Ef2e7602adD1733Bfdb17aC3094d0421B502cB3",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "USDC.e",
+    "chainId": 324,
+    "tokenAddress": "0x1d17CBcF0D6D143135aE902365D2E5e2A16538D4",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "DAI",
+    "chainId": 324,
+    "tokenAddress": "0x4B9eb6c0b6ea15176BBF62841C6B2A8a398cb656",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "LUSD",
+    "chainId": 324,
+    "tokenAddress": "0x503234F203fC7Eb888EEC8513210612a43Cf6115",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  },
+  {
+    "symbol": "MUTE",
+    "chainId": 324,
+    "tokenAddress": "0x0e97C7a0F8B2C9885C8ac9fC6136e829CbC2d436",
+    "primaryPool": "0x8e3a3b1b845a70d820ee974e99eccd6f6a3f7487",
+    "dex": "mute-io"
+  }
+]
+

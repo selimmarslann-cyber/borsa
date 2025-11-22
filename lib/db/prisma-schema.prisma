@@ -1,0 +1,158 @@
+// Prisma Schema for Production Database
+// PostgreSQL database schema for AntiCEX
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Markets
+model Market {
+  id           String   @id @default(uuid())
+  symbol       String   @unique @db.VarChar(50)
+  baseSymbol   String   @db.VarChar(20)
+  quoteSymbol  String   @db.VarChar(20)
+  name         String   @db.VarChar(100)
+  logo         String?  @db.VarChar(255)
+  status       String   @default("active") @db.VarChar(20)
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  // Relations
+  trades       Trade[]
+  orders       Order[]
+  marketStats  MarketStats24h?
+
+  @@index([symbol])
+  @@index([status])
+  @@map("markets")
+}
+
+// Market Statistics (24h cache)
+model MarketStats24h {
+  id              String   @id @default(uuid())
+  marketSymbol    String   @unique @db.VarChar(50)
+  baseSymbol      String   @db.VarChar(20)
+  quoteSymbol     String   @db.VarChar(20)
+  lastPrice       Decimal  @db.Decimal(30, 8) @map("last_price")
+  open24h         Decimal  @db.Decimal(30, 8) @map("open_24h")
+  priceChangeAbs  Decimal  @db.Decimal(30, 8) @map("price_change_abs")
+  priceChangePct  Decimal  @db.Decimal(10, 4) @map("price_change_pct")
+  high24h         Decimal  @db.Decimal(30, 8) @map("high_24h")
+  low24h          Decimal  @db.Decimal(30, 8) @map("low_24h")
+  volume24hBase   Decimal  @db.Decimal(30, 8) @map("volume_24h_base")
+  volume24hQuote  Decimal  @db.Decimal(30, 8) @map("volume_24h_quote")
+  trades24h       Int      @map("trades_24h")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  @@index([marketSymbol])
+  @@map("market_stats_24h")
+}
+
+// Trades
+model Trade {
+  id           String   @id @default(uuid())
+  marketId     String   @db.VarChar(255) @map("market_id")
+  marketSymbol String   @db.VarChar(50) @map("market_symbol")
+  price        Decimal  @db.Decimal(30, 8)
+  quantity     Decimal  @db.Decimal(30, 8)
+  side         String   @db.VarChar(10) // 'buy' | 'sell'
+  executedAt   DateTime @default(now()) @map("executed_at")
+
+  @@index([marketId])
+  @@index([marketSymbol])
+  @@index([executedAt])
+  @@map("trades")
+}
+
+// Orders
+model Order {
+  id             String    @id @default(uuid())
+  marketId       String    @db.VarChar(255) @map("market_id")
+  marketSymbol   String    @db.VarChar(50) @map("market_symbol")
+  userId         String    @db.VarChar(255) @map("user_id")
+  type           String    @db.VarChar(20) // 'limit' | 'market' | 'stop_limit' | 'stop_market'
+  side           String    @db.VarChar(10) // 'buy' | 'sell'
+  price          Decimal?  @db.Decimal(30, 8)
+  quantity       Decimal   @db.Decimal(30, 8)
+  filledQuantity Decimal   @default(0) @db.Decimal(30, 8) @map("filled_quantity")
+  status         String    @db.VarChar(20) // 'open' | 'partially_filled' | 'filled' | 'canceled'
+  timeInForce    String    @default("GTC") @db.VarChar(10) @map("time_in_force")
+  isPostOnly     Boolean   @default(false) @map("is_post_only")
+  createdAt      DateTime  @default(now()) @map("created_at")
+  updatedAt      DateTime  @updatedAt @map("updated_at")
+  executedAt     DateTime? @map("executed_at")
+
+  @@index([userId])
+  @@index([marketId])
+  @@index([marketSymbol])
+  @@index([status])
+  @@index([createdAt])
+  @@map("orders")
+}
+
+// Stop Orders
+model StopOrder {
+  id             String   @id @default(uuid())
+  marketId       String   @db.VarChar(255) @map("market_id")
+  marketSymbol   String   @db.VarChar(50) @map("market_symbol")
+  userId         String   @db.VarChar(255) @map("user_id")
+  type           String   @db.VarChar(20) // 'stop_market' | 'stop_limit'
+  side           String   @db.VarChar(10) // 'buy' | 'sell'
+  triggerPrice   Decimal  @db.Decimal(30, 8) @map("trigger_price")
+  price          Decimal? @db.Decimal(30, 8) // For stop_limit
+  quantity       Decimal  @db.Decimal(30, 8)
+  status         String   @db.VarChar(20) // 'active' | 'triggered' | 'canceled' | 'expired'
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+  triggeredAt    DateTime? @map("triggered_at")
+
+  @@index([userId])
+  @@index([marketSymbol])
+  @@index([status])
+  @@index([triggerPrice])
+  @@map("stop_orders")
+}
+
+// Referral System
+model User {
+  id            String   @id @default(uuid())
+  walletAddress String   @unique @db.VarChar(255) @map("wallet_address")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+model ReferralCode {
+  id           String   @id @default(uuid())
+  code         String   @unique @db.VarChar(20)
+  ownerUserId  String   @db.VarChar(255) @map("owner_user_id")
+  type         String   @db.VarChar(20) // 'standard' | 'influencer'
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@index([code])
+  @@index([ownerUserId])
+  @@map("referral_codes")
+}
+
+model ReferralRelation {
+  id            String   @id @default(uuid())
+  inviterUserId String   @db.VarChar(255) @map("inviter_user_id")
+  inviteeUserId String   @db.VarChar(255) @map("invitee_user_id")
+  level         Int      // 1 or 2
+  referralCode  String   @db.VarChar(20) @map("referral_code")
+  createdAt     DateTime @default(now()) @map("created_at")
+
+  @@index([inviterUserId])
+  @@index([inviteeUserId])
+  @@map("referral_relations")
+}
+
